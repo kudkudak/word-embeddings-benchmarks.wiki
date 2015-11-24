@@ -32,6 +32,8 @@ Contribute:
 
 Extrinsic evaluation (`sentiment`, but first `evaluate`): 
 
+* Extrinstic from: http://www.cs.cmu.edu/~ytsvetko/papers/qvec.pdf
+
 * Sentiment evaluation (Stanford Treebank + IMDB review dataset). 
     * logreg
     * CNN
