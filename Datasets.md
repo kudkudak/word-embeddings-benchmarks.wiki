@@ -1,7 +1,7 @@
-# WORD ANALOGY
+Next: 
+ * http://www.ims.uni-stuttgart.de/forschung/ressourcen/lexika/analogies_ims/analogies.en.html
 
-http://www.ims.uni-stuttgart.de/forschung/ressourcen/lexika/analogies_ims/analogies.en.html
-BLESS
+# WORD ANALOGY
 
 ## EN-WORDREP
 
@@ -196,7 +196,7 @@ Datasets: http://www.aclweb.org/aclwiki/index.php?title=Similarity_(State_of_the
  keywords = {context, invisible web, search, semantic processing, statistical natural language processing},
 } 
 """
- * "The MEN Test Collection contains two sets of English word pairs (one for training and one for testing) together with human-assigned similarity judgments, obtained by crowdsourcing using Amazon Mechanical Turk via the CrowdFlower interface. The collection can be used to train and/or test computer algorithms implementing semantic similarity and relatedness measures."
+ * Description: The MEN Test Collection contains two sets of English word pairs (one for training and one for testing) together with human-assigned similarity judgments, obtained by crowdsourcing using Amazon Mechanical Turk via the CrowdFlower interface. The collection can be used to train and/or test computer algorithms implementing semantic similarity and relatedness measures. 
  
 ## EN-WS353:
  * Type: similarity
