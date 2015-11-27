@@ -311,20 +311,22 @@ WordNet(Miller, 1995).
  * File: rw.txt
  * Language: English
 
- 
-## Multi-WS353
- * Type: attributional similarity, relatedness, multilingual
- * Language: english, spanish, french, ...
- * Url: http://technion.ac.il/~ira.leviant/MultilingualVSMdata.html
- * File: MultilingualWS353Data.zip
- * Multilingual WS353 resource consists of translations of the WS353 word association data set to three languages: German, Italian and Russian. Each of the translated datasets is scored by 13 human judges (crowdworkers) - all fluent speakers of its language. For consistency, we also collected human judgments for the original English corpus according to the same protocol applied to the other languages.
-This dataset allows to explore the impact of the "judgement language" (the language in which word pairs are presented to the human judges) on the resulted similarity scores and to evaluate vector space models on a truly multilingual setup (i.e. when both the training and the test data are multilingual). 
- 
+## Simlext999
+ * Type: attributional similarity
+ * File: EN-SIM999.txt
+ * Url: http://www.cl.cam.ac.uk/~fh295/simlex.html
+ * Description: SimLex-999 is a gold standard resource for the evaluation of models that learn the meaning of words and concepts. SimLex-999 provides a way of measuring how well models capture similarity, rather than relatedness or association. The scores in SimLex-999 therefore differ from other well-known evaluation datasets such as WordSim-353 (Finkelstein et al. 2002). The following two example pairs illustrate the difference - note that clothes are not similar to closets (different materials, function etc.), even though they are very much related:
+ * BibTex: @article{hill2014simlex,
+  title={Simlex-999: Evaluating semantic models with (genuine) similarity estimation},
+  author={Hill, Felix and Reichart, Roi and Korhonen, Anna},
+  journal={arXiv preprint arXiv:1408.3456},
+  year={2014}
+}
+
 ## Multi-Simlex999
  * Type: attributional similarity, multilingual
  * File: MultilingualSimLex999Data.zip
  * Url: http://technion.ac.il/~ira.leviant/MultilingualVSMdata.html
  * Multilingual SimLex999 resource consists of translations of the SimLex999 word similarity data set to three languages: German, Italian and Russian. Each of the translated datasets is scored by 13 human judges (crowdworkers) - all fluent speakers of its language. For consistency, we also collected human judgments for the original English corpus according to the same protocol applied to the other languages.
 This dataset allows to explore the impact of the "judgement language" (the language in which word pairs are presented to the human judges) on the resulted similarity scores and to evaluate vector space models on a truly multilingual setup (i.e. when both the training and the test data are multilingual). 
-
 
