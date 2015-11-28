@@ -60,14 +60,8 @@ Next:
 * Language: english
 * Url: https://sites.google.com/site/semeval2012task2/home
 * Citation: Measuring degrees of relational similarity. In *SEM 2012: The First Joint Conference on Lexical and Computational Semantics (SemEval 2012)
-* File: SemEval2012.zip
+* File: EN-SEMVAL2012-2/*.txt
 * Description: The task is, given two pairs of words, A:B and C:D, determine the degree to which the semantic relations between A and B are similar to those between C and D. Unlike the more familiar task of semantic relation identification, which assigns each word pair to a discrete semantic relation class, this task recognizes the continuous range of degrees of relational similarity. The challenge is to determine the degrees of relational similarity between a given reference word pair and a variety of other pairs, mostly in the same general semantic relation class as the reference pair.
-    
-Several open questions regarding predict vectors remain. In this paper, we focus on two shortcomings
-of previous analyses. First, the analogies in the “syntactic” and “semantic” benchmark datasets by
-Mikolov et al. (2013) in fact cover mostly morpho-syntactic relations – even in the semantic category.
-Consequently, it is still unknown to what extent predict vector spaces encode deep semantic relatedness,
-such as paradigmatic relations
 
 # WORD CATEGORIZATION
 
@@ -332,4 +326,3 @@ WordNet(Miller, 1995).
  * Url: http://technion.ac.il/~ira.leviant/MultilingualVSMdata.html
  * Multilingual SimLex999 resource consists of translations of the SimLex999 word similarity data set to three languages: German, Italian and Russian. Each of the translated datasets is scored by 13 human judges (crowdworkers) - all fluent speakers of its language. For consistency, we also collected human judgments for the original English corpus according to the same protocol applied to the other languages.
 This dataset allows to explore the impact of the "judgement language" (the language in which word pairs are presented to the human judges) on the resulted similarity scores and to evaluate vector space models on a truly multilingual setup (i.e. when both the training and the test data are multilingual). 
-
