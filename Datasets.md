@@ -10,6 +10,7 @@ Next:
 
  * Description: This dataset can be thought to be just an enlarged version of the Google dataset with around 260 mln of pairs.
  * Language: English
+ * File: analogy/EN-WORDREP
  * Url: http://research.microsoft.com/en-us/um/beijing/events/kpdltm2014/Program.htm
  * BibTex: @article{gao2014wordrep,
       title={Wordrep: A benchmark for research on learning word representations},
