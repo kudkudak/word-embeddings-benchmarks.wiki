@@ -70,7 +70,7 @@ Next:
   * Type: categorization
   * Language: english
   * Evaluation: CLUTO  Repeated Bisections
-  * File: concnouns.categorization.dataset.txt
+  * File: EN-ESSLI-1a.txt
   * Url: http://wordspace.collocations.de/doku.php/data:esslli2008:concrete_nouns_categorization
   * Description: he goal of the sub-task is to group concrete nouns into semantic categories.
 
@@ -80,7 +80,7 @@ The data set consists of 44 concrete nouns, belonging to 6 semantic categories (
   * Type: categorization
   * Evaluation: CLUTO  Repeated Bisections
   * Language: english
-  * File: concabst.dataset.txt.gz
+  * File: EN-ESSLI-2b.txt
   * Url: http://wordspace.collocations.de/doku.php/data:esslli2008:abstract_concrete_nouns_discrimination
   * Description: The data set consists of 40 nouns extracted from the MRC Psycholinguistic Database, with ratings by human subjects on the concreteness scale. The nouns have been classified into three classes: HI, LO and ME being highly, low and medium abstract nouns.
   
@@ -88,7 +88,7 @@ The data set consists of 44 concrete nouns, belonging to 6 semantic categories (
   * Type: categorization
   * Language: english
   * Evaluation: CLUTO  Repeated Bisections
-  * File: verb.categorization.dataset.txt.gz
+  * File: EN-ESSLI-2c.txt
   * Url: http://wordspace.collocations.de/doku.php/data:esslli2008:verb_categorization
   * Descirption: The goal of the sub-task is to group verbs into semantic categories.
 The data set consists of 45 verbs, belonging to 9 semantic classes. The classification scheme is inspired by P. Vinson & G. Vigliocco (2007), “Semantic Feature Production Norms for a Large Set of Objects and Events”, Behavior Research Methods, which in turn closely follows the classification proposed in Levin (1993).
