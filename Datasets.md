@@ -69,6 +69,7 @@ Next:
 ## EN-ESSLI-1a
   * Type: categorization
   * Language: english
+  * Evaluation: CLUTO  Repeated Bisections
   * File: concnouns.categorization.dataset.txt
   * Url: http://wordspace.collocations.de/doku.php/data:esslli2008:concrete_nouns_categorization
   * Description: he goal of the sub-task is to group concrete nouns into semantic categories.
@@ -77,6 +78,7 @@ The data set consists of 44 concrete nouns, belonging to 6 semantic categories (
 
 ## EN-ESSLI-2b
   * Type: categorization
+  * Evaluation: CLUTO  Repeated Bisections
   * Language: english
   * File: concabst.dataset.txt.gz
   * Url: http://wordspace.collocations.de/doku.php/data:esslli2008:abstract_concrete_nouns_discrimination
@@ -85,6 +87,7 @@ The data set consists of 44 concrete nouns, belonging to 6 semantic categories (
 ## EN-ESSLI-2c
   * Type: categorization
   * Language: english
+  * Evaluation: CLUTO  Repeated Bisections
   * File: verb.categorization.dataset.txt.gz
   * Url: http://wordspace.collocations.de/doku.php/data:esslli2008:verb_categorization
   * Descirption: The goal of the sub-task is to group verbs into semantic categories.
