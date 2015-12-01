@@ -312,11 +312,11 @@ WordNet(Miller, 1995).
  * File: rw.txt
  * Language: English
 
-## Simlext999
+## SimLex999
  * Type: attributional similarity
  * File: EN-SIM999.txt
  * Url: http://www.cl.cam.ac.uk/~fh295/simlex.html
- * Description: SimLex-999 is a gold standard resource for the evaluation of models that learn the meaning of words and concepts. SimLex-999 provides a way of measuring how well models capture similarity, rather than relatedness or association. The scores in SimLex-999 therefore differ from other well-known evaluation datasets such as WordSim-353 (Finkelstein et al. 2002). The following two example pairs illustrate the difference - note that clothes are not similar to closets (different materials, function etc.), even though they are very much related:
+ * Description: SimLex-999 is a gold standard resource for the evaluation of models that learn the meaning of words and concepts. SimLex-999 provides a way of measuring how well models capture similarity, rather than relatedness or association. The scores in SimLex-999 therefore differ from other well-known evaluation datasets such as WordSim-353 (Finkelstein et al. 2002). The following two example pairs illustrate the difference - note that clothes are not similar to closets (different materials, function etc.), even though they are very much related: coast - shore	9.00	9.10, clothes - closet	1.96	8.00
  * BibTex: @article{hill2014simlex,
   title={Simlex-999: Evaluating semantic models with (genuine) similarity estimation},
   author={Hill, Felix and Reichart, Roi and Korhonen, Anna},
