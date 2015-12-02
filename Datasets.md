@@ -2,6 +2,7 @@ Next:
  * http://www.ims.uni-stuttgart.de/forschung/ressourcen/lexika/analogies_ims/analogies.en.html
  * Sentence embedding tasks (quite interesting for word embeddings), for instance Microsoft Paragraph dataset
  * SemEval 2010-2015 tasks
+ * Sentence completion http://research.microsoft.com/en-us/projects/scc/
 
 
 # WORD ANALOGY
