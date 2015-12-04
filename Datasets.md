@@ -95,27 +95,20 @@ The data set consists of 44 concrete nouns, belonging to 6 semantic categories (
 The data set consists of 45 verbs, belonging to 9 semantic classes. The classification scheme is inspired by P. Vinson & G. Vigliocco (2007), “Semantic Feature Production Norms for a Large Set of Objects and Events”, Behavior Research Methods, which in turn closely follows the classification proposed in Levin (1993).
 The data set consists of 44 concrete nouns, belonging to 6 semantic categories (four animates and two inanimates). The nouns are included in the feature norms described in McRae et al. (2005) 
 
-##  EN-BATTIG
+##  EN-BATTIG-UPDATED
   * Type: categorization
   * Language: english
-  * File: en-batting.txt (TODO: construct from arcive)
-  * Url: http://clic.cimec.unitn.it/strudel/
-  * BibTex: Strudel: A corpus-based semantic model based on properties and types
-  * Description: We constructed a test set of 10 common concrete categories extracted from the norms of
-        Van Overschelde, Rawson, and Dunlosky (2004). For each superordinate category, we
-        selected up to 10 concepts, as ordered by typicality rating according to the norms, and that
-        were also attested in our concept list and in the McRae norms. The resulting test set contains
-        the following 83 concepts
-        (land) mammals: dog, elephant, cat, cow, lion, pig, horse, bear, tiger, deer
-        birds: robin, sparrow, pigeon, chicken, eagle, duck, owl, penguin, hawk, crow
-        fish: cod, goldfish, minnow, salmon, trout, tuna
-        vegetables: broccoli, spinach, lettuce, potato, onion, carrot, cucumber, peas, celery, beans
-        fruit: apple, orange, grape, peach, strawberry, plum, grapefruit
-        trees: oak, pine, birch, cedar
-        vehicles: boat, car, ship, truck, motorcycle, helicopter, bus, aeroplane, train, bicycle
-        clothes: shirt, pants, socks, jacket, sweater, bra, skirt, coat, dress, blouse
-        tools: screwdriver, hammer, chisel, wrench, sandpaper, pliers
-        kitchenware: cup, bowl, spoon, pan, pot, blender, ladle, strainer, colander
+  * File: en-batting
+  * Url: https://cran.r-project.org/web/packages/WordPools
+  * Referece: W.F Battig & W.E Montague (1969). Category norms for verbal items in 56 categories: A replication
+and extension of the Connecticut norms. Journal of Experimental Psychology, 80 (1969), pp.
+1-46
+  * Description: This dataset comprises a ranked list of 5231 words listed in 56 taxonomic categories by people
+who were asked to list as many exemplars of a given category ("a precious stone", "a unit of time",
+"a fruit", "a color", etc.). Participants had 30s to generate as many responses to each category as
+possible, after which time the next category name was presented.
+Included in this dataset are all words from the Battig and Montague (1969) norms listed with
+freq > 1.
 
 ## EN-BLESS
     * Type: categorization
