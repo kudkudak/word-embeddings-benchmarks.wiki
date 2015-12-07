@@ -82,6 +82,6 @@ Embeddings:
 - CBOW/SG - simple paradygmatic https://code.google.com/p/word2vec/
 - NNSE - simple paradygmatic (http://www.cs.cmu.edu/~bmurphy/NNSE/)
 - GLoVe - simple paradygmatic http://nlp.stanford.edu/projects/glove/
-- NDWV (non disttributional) http://arxiv.org/pdf/1506.05230.pdf
+- NDWV (non disttributional) http://arxiv.org/pdf/1506.05230.pdf, https://github.com/mfaruqui/non-distributional
 - HDC/PDC (syn + par) - state of the art? http://ofey.me/projects/wordrep/
 - NTM based (http://arxiv.org/pdf/1504.00548v3.pdf F.Hill
