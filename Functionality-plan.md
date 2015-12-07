@@ -84,4 +84,4 @@ Embeddings:
 - GLoVe - simple paradygmatic http://nlp.stanford.edu/projects/glove/
 - NDWV (non disttributional) http://arxiv.org/pdf/1506.05230.pdf, https://github.com/mfaruqui/non-distributional
 - HDC/PDC (syn + par) - state of the art? http://ofey.me/projects/wordrep/
-- NTM based (http://arxiv.org/pdf/1504.00548v3.pdf F.Hill
+- NTM based (http://arxiv.org/pdf/1504.00548v3.pdf F.Hill https://www.cl.cam.ac.uk/~fh295/TEmbz.tar.gz
