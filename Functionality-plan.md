@@ -79,6 +79,7 @@ Knowledge:
 Suggested word embeddings:
 Embeddings:
 
+- Paragram-SL999 - not sure? - http://ttic.uchicago.edu/~wieting/
 - CBOW/SG - simple paradygmatic https://code.google.com/p/word2vec/
 - NNSE - simple paradygmatic (http://www.cs.cmu.edu/~bmurphy/NNSE/)
 - GLoVe - simple paradygmatic http://nlp.stanford.edu/projects/glove/
