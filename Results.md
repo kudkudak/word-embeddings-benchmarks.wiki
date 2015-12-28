@@ -1,6 +1,12 @@
-Results of embeddings available in the package 
+Results of embeddings available in the package obtained using this [script](https://github.com/kudkudak/word-embeddings-benchmarks/blob/dev/scripts/evaluate_embeddings.py)
 
-Rows are sorted by average ranking for each benchmark.
+Rows are sorted by summed ranking for each benchmark.
+
+Sources of embeddings:
+* [GloVe](http://nlp.stanford.edu/projects/glove/)
+* [HDC & PDC](http://ofey.me/projects/wordrep/)
+* [NTM](https://www.cl.cam.ac.uk/~fh295/)
+* [SG Google News](https://code.google.com/p/word2vec/)
 
 <table border="1" class="dataframe">
   <thead>
