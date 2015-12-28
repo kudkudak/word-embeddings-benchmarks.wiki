@@ -75,7 +75,7 @@ Sources of embeddings:
       <td><b> 0.644 </b></td>
     </tr>
     <tr>
-      <th>SG GoogleNews</th>
+      <th>SG GoogleNews (word2vec)</th>
       <td>0.741</td>
       <td>0.670</td>
       <td>0.761</td>
