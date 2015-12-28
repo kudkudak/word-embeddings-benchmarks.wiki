@@ -2,7 +2,7 @@ Results of different publicly available embeddings calculated using this [script
 
 Rows are sorted by summed ranking for each benchmark.
 
-Please keep in mind that embeddings were trained on different corpora (however most of them on some version of wikipedia dump with various preprocessing), this page doesn't claim to be any sort of serious benchmark of word embeddings. Please see for instance this [paper](https://levyomer.files.wordpress.com/2015/03/improving-distributional-similarity-tacl-2015.pdf) by O. Levy et al. for a thorough exploratory analysis.
+Please keep in mind that embeddings were trained on different corpuses (however most of them on some version of wikipedia dump with various preprocessing), this page doesn't claim to be any sort of serious benchmark of word embeddings. Please see for instance this [paper](https://levyomer.files.wordpress.com/2015/03/improving-distributional-similarity-tacl-2015.pdf) by O. Levy et al. for a thorough exploratory analysis.
 
 Sources of embeddings:
 * [GloVe](http://nlp.stanford.edu/projects/glove/)
