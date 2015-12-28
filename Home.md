@@ -7,7 +7,7 @@ Please keep in mind that embeddings were trained on different corpuses (however 
 Sources of embeddings:
 * [GloVe](http://nlp.stanford.edu/projects/glove/)
 * [HDC & PDC](http://ofey.me/projects/wordrep/)
-* [NTM](https://www.cl.cam.ac.uk/~fh295/)
+* [NMT](https://www.cl.cam.ac.uk/~fh295/)
 * [SG Google News](https://code.google.com/p/word2vec/)
 
 <table border="1" class="dataframe">
