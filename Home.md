@@ -4,7 +4,7 @@ Results of different publicly available embeddings calculated using this [script
 
 * Please keep in mind that embeddings were trained on different corpuses (however most of them on some version of wikipedia dump with various preprocessing), this page doesn't claim to be any sort of serious benchmark of word embeddings. Please see for instance this [paper](https://levyomer.files.wordpress.com/2015/03/improving-distributional-similarity-tacl-2015.pdf) by O. Levy et al. for a thorough exploratory analysis.
 
-* There are no good skip-gram or cbow embeddings available online. I will include results once I train them myself.
+* There are no good skip-gram or CBOW embeddings available online. I will include results once I train them myself.
 
 Sources of embeddings:
 * [GloVe](http://nlp.stanford.edu/projects/glove/)
