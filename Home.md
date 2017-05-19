@@ -13,6 +13,7 @@ Sources of embeddings:
 * [HDC & PDC](http://ofey.me/projects/wordrep/)
 * [NMT](https://www.cl.cam.ac.uk/~fh295/)
 * [SG Google News](https://code.google.com/p/word2vec/)
+* [LexVec](https://github.com/alexandres/lexvec)
 
 <table border="1" class="dataframe">
   <thead>
@@ -417,6 +418,26 @@ Sources of embeddings:
       <td>0.409</td>
       <td>0.525</td>
       <td>0.400</td>
+    </tr>
+    <tr>
+      <th>LexVec which="commoncrawl-W+C"</th>
+      <td>0.809</td>
+      <td>0.712</td>
+      <td>0.765</td>
+      <td>0.478</td>
+      <td>0.419</td>
+      <td>0.647</td>
+      <td>0.571</td>
+      <td>0.756</td>
+      <td>0.710</td>
+      <td>0.601</td>
+      <td>0.187</td>
+      <td>0.612</td>
+      <td>0.795</td>
+      <td>0.438</td>
+      <td>0.818</td>
+      <td>0.750</td>
+      <td>0.667</td>
     </tr>
   </tbody>
 </table>
