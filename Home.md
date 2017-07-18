@@ -399,7 +399,6 @@ Sources of embeddings:
       <td>0.700</td>
       <td>0.489</td>
     </tr>
-    
     <tr>
       <th>LexVec which="commoncrawl-W+C"</th>
       <td>0.809</td>
