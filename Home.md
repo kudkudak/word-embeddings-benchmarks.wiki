@@ -399,26 +399,7 @@ Sources of embeddings:
       <td>0.700</td>
       <td>0.489</td>
     </tr>
-    <tr>
-      <th>GloVe dim=300 corpus=common-crawl-840B</th>
-      <td>0.017</td>
-      <td>0.129</td>
-      <td>-0.105</td>
-      <td>0.078</td>
-      <td>-0.067</td>
-      <td>-0.022</td>
-      <td>-0.064</td>
-      <td>0.043</td>
-      <td>0.001</td>
-      <td>0.008</td>
-      <td>0.042</td>
-      <td>0.192</td>
-      <td>0.225</td>
-      <td>0.103</td>
-      <td>0.409</td>
-      <td>0.525</td>
-      <td>0.400</td>
-    </tr>
+    
     <tr>
       <th>LexVec which="commoncrawl-W+C"</th>
       <td>0.809</td>
