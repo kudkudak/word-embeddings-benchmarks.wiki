@@ -40,24 +40,46 @@ Sources of embeddings:
   </thead>
   <tbody>
     <tr>
+      <th>LexVec which="commoncrawl-W+C"</th>
+      <td><b>0.809</b></td>
+      <td><b>0.712</b></td>
+      <td>0.765</td>
+      <td><b> 0.478</b></td>
+      <td>0.419</td>
+      <td>0.647</td>
+      <td>0.571</td>
+      <td>0.756</td>
+      <td>0.710</td>
+      <td><b>0.601</b></td>
+      <td>0.187</td>
+      <td>0.612</td>
+      <td>0.795</td>
+      <td>0.438</td>
+      <td><b>0.818</b></td>
+      <td><b>0.750</b></td>
+      <td><b>0.667</b></td>
+    </tr>
+    <tr>
       <th>PDC dim=300</th>
-      <td><b> 0.773 </b></td>
-      <td><b> 0.672 </b></td>
+      <td>0.773 </td>
+      <td> 0.672 </b></td>
       <td><b> 0.790 </b></td>
-      <td><b> 0.455 </b></td>
+      <td>0.455 </td>
       <td><b> 0.427 </b></td>
       <td><b> 0.721 </b></td>
       <td><b> 0.641 </b></td>
       <td><b> 0.789 </b></td>
       <td><b> 0.748 </b></td>
-      <td><b> 0.596 </b></td>
+      <td> 0.596 </td>
       <td><b> 0.290 </b></td>
+
       <td><b> 0.639 </b></td>
       <td><b> 0.805 </b></td>
+
       <td><b> 0.431 </b></td>
-      <td><b> 0.773 </b></td>
-      <td><b> 0.725 </b></td>
-      <td><b> 0.644 </b></td>
+      <td> 0.773 </td>
+      <td> 0.725 </td>
+      <td> 0.644 </td>
     </tr>
     <tr>
       <th>HDC dim=300</th>
@@ -398,26 +420,6 @@ Sources of embeddings:
       <td>0.659</td>
       <td>0.700</td>
       <td>0.489</td>
-    </tr>
-    <tr>
-      <th>LexVec which="commoncrawl-W+C"</th>
-      <td>0.809</td>
-      <td>0.712</td>
-      <td>0.765</td>
-      <td>0.478</td>
-      <td>0.419</td>
-      <td>0.647</td>
-      <td>0.571</td>
-      <td>0.756</td>
-      <td>0.710</td>
-      <td>0.601</td>
-      <td>0.187</td>
-      <td>0.612</td>
-      <td>0.795</td>
-      <td>0.438</td>
-      <td>0.818</td>
-      <td>0.750</td>
-      <td>0.667</td>
     </tr>
   </tbody>
 </table>
