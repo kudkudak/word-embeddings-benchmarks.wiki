@@ -54,7 +54,7 @@ Sources of embeddings:
       <td>0.187</td>
       <td>0.612</td>
       <td>0.795</td>
-      <td>0.438</td>
+      <td><b>0.438</b></td>
       <td><b>0.818</b></td>
       <td><b>0.750</b></td>
       <td><b>0.667</b></td>
@@ -72,11 +72,9 @@ Sources of embeddings:
       <td><b> 0.748 </b></td>
       <td> 0.596 </td>
       <td><b> 0.290 </b></td>
-
       <td><b> 0.639 </b></td>
       <td><b> 0.805 </b></td>
-
-      <td><b> 0.431 </b></td>
+      <td>0.431 </td>
       <td> 0.773 </td>
       <td> 0.725 </td>
       <td> 0.644 </td>
