@@ -1,4 +1,4 @@
-Results of different publicly available embeddings calculated using this [script](https://github.com/kudkudak/word-embeddings-benchmarks/blob/dev/scripts/evaluate_embeddings.py). 
+Results of different publicly available embeddings calculated using this [script](https://github.com/kudkudak/word-embeddings-benchmarks/blob/master/scripts/evaluate_embeddings.py). 
 
 * Rows are sorted by summed ranking for each benchmark.
 
