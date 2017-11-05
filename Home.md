@@ -14,6 +14,7 @@ Sources of embeddings:
 * [NMT](https://www.cl.cam.ac.uk/~fh295/)
 * [SG Google News](https://code.google.com/p/word2vec/)
 * [LexVec](https://github.com/alexandres/lexvec)
+* [FastText](https://fasttext.cc/docs/en/pretrained-vectors.html#content)
 
 <table border="1" class="dataframe">
   <thead>
